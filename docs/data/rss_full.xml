@@ -5,7 +5,21 @@
     <link>https://guluor-w.github.io/Automated-news-scraping/</link>
     <description>新闻完整清单 RSS 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:50:11 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:36:19 +0800</lastBuildDate>
+    <item>
+      <title>我省划定人工智能产业千亿元目标</title>
+      <link>https://www.jl.gov.cn/./yaowen/202612/t20261205_3692324.html</link>
+      <guid isPermaLink="true">https://www.jl.gov.cn/./yaowen/202612/t20261205_3692324.html</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+      <description>吉林省人民政府｜地方政府-吉林</description>
+    </item>
+    <item>
+      <title>关于开展人工智能赋能中小企业视频课程征集工作的通知</title>
+      <link>http://gxt.ln.gov.cn/gxt/tztg/2026120410211232666/index.shtml</link>
+      <guid isPermaLink="true">http://gxt.ln.gov.cn/gxt/tztg/2026120410211232666/index.shtml</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+      <description>辽宁省工业和信息化厅｜地方工信-辽宁</description>
+    </item>
     <item>
       <title>工业和信息化部等五部门办公厅关于联合开展制造业中试验证需求征集工作的通知</title>
       <link>http://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_b982af075a1e49b5af5a5b611811ee12.html</link>
@@ -2521,10 +2535,10 @@
     </item>
     <item>
       <title>刘烈宏赴江西省调研数据要素市场化配置改革工作推进情况</title>
-      <link>https://www.nda.gov.cn/sjj/jgsz/jld/llh/llhldhd/1122/20261122131049480043479_pc.html</link>
-      <guid isPermaLink="true">https://www.nda.gov.cn/sjj/jgsz/jld/llh/llhldhd/1122/20261122131049480043479_pc.html</guid>
+      <link>https://www.nda.gov.cn/sjj/swdt/sjdt/1122/20261122131049480043479_pc.html</link>
+      <guid isPermaLink="true">https://www.nda.gov.cn/sjj/swdt/sjdt/1122/20261122131049480043479_pc.html</guid>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0800</pubDate>
-      <description>国家数据局｜国家数据局-领导活动</description>
+      <description>国家数据局｜国家数据局-司局动态</description>
     </item>
     <item>
       <title>推动绿色算力产业高质量发展</title>
@@ -2780,10 +2794,10 @@
     </item>
     <item>
       <title>刘烈宏赴湖南省调研数据要素市场化配置改革工作推进情况</title>
-      <link>https://www.nda.gov.cn/sjj/swdt/sjdt/1120/20261120213757823676950_pc.html</link>
-      <guid isPermaLink="true">https://www.nda.gov.cn/sjj/swdt/sjdt/1120/20261120213757823676950_pc.html</guid>
+      <link>https://www.nda.gov.cn/sjj/ywpd/sjzg/1120/20261120213757823676950_pc.html</link>
+      <guid isPermaLink="true">https://www.nda.gov.cn/sjj/ywpd/sjzg/1120/20261120213757823676950_pc.html</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-      <description>国家数据局｜国家数据局-司局动态</description>
+      <description>国家数据局｜国家数据局-业务频道</description>
     </item>
     <item>
       <title>全省首家！哈电集团入选“领航级智能工厂”培育名单</title>

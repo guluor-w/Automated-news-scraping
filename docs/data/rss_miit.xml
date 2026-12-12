@@ -5,7 +5,7 @@
     <link>https://guluor-w.github.io/Automated-news-scraping/</link>
     <description>来源包含&quot;工信&quot;的新闻 RSS 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:35:21 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:17:12 +0800</lastBuildDate>
     <item>
       <title>三部门关于印发《节水载体达标建设实施办法（试行）》的通知</title>
       <link>https://www.miit.gov.cn/xwfb/zxzc/art/2026/art_99b5afa5f97b4c2ea165354794704640.html</link>
@@ -47,6 +47,13 @@
       <guid isPermaLink="true">http://gxt.hunan.gov.cn/gxt/xxgk_71033/gzdt/xintszs/202612/t20261211_34123956.html</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
       <description>湖南省工业和信息化厅｜地方工信-湖南</description>
+    </item>
+    <item>
+      <title>山东35条新政加码先进制造业</title>
+      <link>http://gxt.shandong.gov.cn/art/2026/12/10/art_15171_10378236.html</link>
+      <guid isPermaLink="true">http://gxt.shandong.gov.cn/art/2026/12/10/art_15171_10378236.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+      <description>山东省工业和信息化厅｜地方工信-山东</description>
     </item>
     <item>
       <title>工业和信息化部办公厅关于开展工业互联网平台培育培优工作的通知</title>

@@ -5,7 +5,56 @@
     <link>https://guluor-w.github.io/Automated-news-scraping/</link>
     <description>新闻完整清单 RSS 订阅</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 19:50:08 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:39:50 +0800</lastBuildDate>
+    <item>
+      <title>央视新闻 | 国家数据局：研究出台相关政策促进词元生产供给</title>
+      <link>https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226210353265162394_pc.html</link>
+      <guid isPermaLink="true">https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226210353265162394_pc.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <description>国家数据局｜国家数据局-媒体声音</description>
+    </item>
+    <item>
+      <title>新华社 | 我国日均词元调用量超1200万亿</title>
+      <link>https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205432829562291_pc.html</link>
+      <guid isPermaLink="true">https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205432829562291_pc.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <description>国家数据局｜国家数据局-媒体声音</description>
+    </item>
+    <item>
+      <title>#文物动态# 12月23日，吉林大学举办“说文·古文字智慧平台”发布会，30余所高校和科研机构百余名学者与会。 平台取名自东汉许慎《说文解字》，设“说文”“稽文</title>
+      <link>https://m.weibo.cn/detail/5380465491708858</link>
+      <guid isPermaLink="true">https://m.weibo.cn/detail/5380465491708858</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <description>中国文博｜微博-中国文博</description>
+    </item>
+    <item>
+      <title>【 #22号线总体设计师揭秘新车# 】 #22号线是北京最长最快地铁# 北京轨道交通22号线（平谷线）12月26日通车。京投装备技术研究院22号线总体设计师闫宏</title>
+      <link>https://video.weibo.com/show?fid=1034%3A5380253439164423&amp;luicode=10000011&amp;lfid=1005052418724427&amp;launchid=10000360-page_H5</link>
+      <guid isPermaLink="true">https://video.weibo.com/show?fid=1034%3A5380253439164423&amp;luicode=10000011&amp;lfid=1005052418724427&amp;launchid=10000360-page_H5</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <description>北京发布｜微博-北京发布</description>
+    </item>
+    <item>
+      <title>【《喝水的学问》：读懂每一滴自来水】 #读浙# 本书从公众日常饮水的真实疑问出发，辨析常见误区，回顾古今净水智慧，解读现代水处理工艺，并回应饮用水标准等公众关切</title>
+      <link>https://m.weibo.cn/detail/5380467001393418</link>
+      <guid isPermaLink="true">https://m.weibo.cn/detail/5380467001393418</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <description>浙江发布｜微博-浙江发布</description>
+    </item>
+    <item>
+      <title>【 #新疆一所学校为学生配发闪光肩灯# 】这个安全小装备太赞了！近日，新疆新源县种羊场小学给学生佩戴闪光肩灯，路上一眼就能看见，守护孩子们平安出行。网友：建议全</title>
+      <link>https://video.weibo.com/show?fid=1034%3A5380028989636668&amp;luicode=10000011&amp;lfid=1005052541592687&amp;launchid=10000360-page_H5</link>
+      <guid isPermaLink="true">https://video.weibo.com/show?fid=1034%3A5380028989636668&amp;luicode=10000011&amp;lfid=1005052541592687&amp;launchid=10000360-page_H5</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <description>新疆发布｜微博-新疆发布</description>
+    </item>
+    <item>
+      <title>#天津新闻# 【天开津南园工业4.0数字化企业迈入实质运营阶段，“黑灯工厂”首款试生产产品下线】近日，天开津南园企业元驰智行（天津）科技有限公司取得关键进展：厂</title>
+      <link>https://m.weibo.cn/detail/5380489146794470</link>
+      <guid isPermaLink="true">https://m.weibo.cn/detail/5380489146794470</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <description>天津发布｜微博-天津发布</description>
+    </item>
     <item>
       <title>北京规模以上制造业企业数字化转型全面达标 制造工厂“数”聚动能向“智”跃升</title>
       <link>https://www.beijing.gov.cn/fuwu/lqfw/gggs/202612/t20261226_5019281.html</link>
@@ -64,10 +113,10 @@
     </item>
     <item>
       <title>国家算力互联互通区域（福建）节点启动试运行</title>
-      <link>http://gxt.fujian.gov.cn/./zwgk/xw/jxyw/202612/t20261225_7272975.htm</link>
-      <guid isPermaLink="true">http://gxt.fujian.gov.cn/./zwgk/xw/jxyw/202612/t20261225_7272975.htm</guid>
+      <link>https://www.fujian.gov.cn/xwdt/fjyw/./202612/t20261225_7272461.htm</link>
+      <guid isPermaLink="true">https://www.fujian.gov.cn/xwdt/fjyw/./202612/t20261225_7272461.htm</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
-      <description>福建省工业和信息化厅｜地方工信-福建</description>
+      <description>福建省人民政府｜地方政府-福建</description>
     </item>
     <item>
       <title>自治区工业和信息化厅召开干部大会 传达学习自治区新型工业化推进大会精神</title>
